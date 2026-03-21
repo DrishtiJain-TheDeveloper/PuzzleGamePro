@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🧩 Puzzle Game Pro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LANDING PAGE -->
+  <div id="landing" class="screen active">
+    <div class="landing-bg"></div>
+    <div class="landing-content">
+      <h1 class="title bounce">🧩 Puzzle Game Pro</h1>
+      <p class="subtitle">Slide, swap &amp; solve!</p>
+      <div class="card">
+        <label>Difficulty</label>
+        <select id="difficultySelect">
+          <option value="easy">Easy (3×3)</option>
+          <option value="medium">Medium (4×4)</option>
+          <option value="hard">Hard (5×5)</option>
+        </select>
+        <label>Image</label>
+        <select id="imageSelect"></select>
+        <button id="startBtn" class="btn btn-primary">▶ Start Game</button>
+        <button id="themeBtn" class="btn btn-secondary">🌙 Toggle Theme</button>
+      </div>
+      <footer class="footer rainbow">✨ Prepared by Drishti Jain ✨</footer>
+    </div>
+  </div>
+
+  <!-- GAME PAGE -->
+  <div id="game" class="screen">
+    <div id="topBar">
+      <button id="menuBtn" class="btn btn-sm">🔙 Menu</button>
+      <span id="timerDisplay">⏱ 0s</span>
+      <span id="movesDisplay">🔢 0 moves</span>
+      <button id="previewBtn" class="btn btn-sm">👁 Preview</button>
+      <button id="shuffleBtn" class="btn btn-sm">🔀 Shuffle</button>
+      <button id="resetBtn" class="btn btn-sm">🔁 Reset</button>
+    </div>
+    <div id="boardWrapper">
+      <div id="board"></div>
+    </div>
+    <div id="progressBar"><div id="progressFill"></div></div>
+  </div>
+
+  <!-- PREVIEW MODAL -->
+  <div id="previewModal" class="modal hidden">
+    <div class="modal-inner">
+      <img id="previewImg" src="" alt="Preview" />
+      <button id="closePreview" class="btn btn-secondary">✕ Close</button>
+    </div>
+  </div>
+
+  <!-- WIN MODAL -->
+  <div id="winModal" class="modal hidden">
+    <div class="modal-inner win-modal">
+      <div class="confetti-container" id="confetti"></div>
+      <h2>🎉 Puzzle Solved!</h2>
+      <p id="winStats"></p>
+      <button id="playAgainBtn" class="btn btn-primary">🔁 Play Again</button>
+      <button id="menuFromWin" class="btn btn-secondary">🏠 Main Menu</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
